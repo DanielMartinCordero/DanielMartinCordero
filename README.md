@@ -6,7 +6,7 @@ I'm Daniel, a second-year **Multiplatform Application Development (DAM)** studen
 
 I learn by building things that work end to end, and I care about the parts nobody sees: clean structure, safe configuration and honest documentation.
 
-- 🔭 Currently building **ParfumDex**, a Flutter + Firebase app
+- 🔭 Currently building **Perfuvia**, a Flutter + Firebase app
 - 🌱 Learning **JavaFX** for desktop applications
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
@@ -57,7 +57,7 @@ I learn by building things that work end to end, and I care about the parts nobo
 ### Featured
 
 <p align="center">
-  <a href="https://github.com/DanielMartinCordero/parfum_dex"><img src="assets/card-parfumdex.svg" width="49%" alt="ParfumDex"></a>
+  <a href="https://github.com/DanielMartinCordero/Perfuvia"><img src="assets/card-perfuvia.svg" width="49%" alt="Perfuvia"></a>
   <a href="https://github.com/DanielMartinCordero/gen-video-orchestrator"><img src="assets/card-video-pipeline.svg" width="49%" alt="AI Video Pipeline"></a>
 </p>
 
